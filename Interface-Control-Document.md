@@ -25,7 +25,7 @@
 | 7 |  | |
 
 ***
-**RoboRIO - DIO**
+**RoboRIO Digital Input Output (DIO)**
 
 | Pin Assignment| Actuation | Signal Definition |
 | --- | --- | --- |
