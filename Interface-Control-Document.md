@@ -12,7 +12,7 @@
 | 7 |  | |
 
 ***
-**RoboRIO Pulse Width Modulation (PWM) **
+**RoboRIO Pulse Width Modulation (PWM)**
 
 | Pin Assignment| Actuation | Signal Definition |
 | --- | --- | --- |
@@ -25,7 +25,7 @@
 | 7 |  | |
 
 ***
-**RoboRIO - DIO **
+**RoboRIO - DIO**
 
 | Pin Assignment| Actuation | Signal Definition |
 | --- | --- | --- |
