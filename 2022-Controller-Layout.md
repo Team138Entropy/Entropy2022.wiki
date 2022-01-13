@@ -1,7 +1,10 @@
 
 ***
 Controller Layouts
-Proposed Controllers: XBOX
+
+Driver Controller: XBOX
+
+Operator Controller: XBOX
 
 ***
 **Driver Controller**
